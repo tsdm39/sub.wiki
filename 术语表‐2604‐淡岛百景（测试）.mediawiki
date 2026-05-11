@@ -1,206 +1,206 @@
 {| class="wikitable"
-! nowrap="nowrap" | 角色及其他
-! nowrap="nowrap" | 中文译名
+! nowrap="nowrap" align="center" | 角色及其他
+! nowrap="nowrap" align="center" | 中文译名
 ! 简介
 |-
-| nowrap="nowrap" | 鹿鳴館<br>（ろくめいかん）
-| nowrap="nowrap" | 鹿鸣馆
+| nowrap="nowrap" align="center" | 鹿鳴館<br>（ろくめいかん）
+| nowrap="nowrap" align="center" | 鹿鸣馆
 | 无
 |-
-| nowrap="nowrap" | 淡島合宿所
-| nowrap="nowrap" | 淡岛合宿所
+| nowrap="nowrap" align="center" | 淡島合宿所
+| nowrap="nowrap" align="center" | 淡岛合宿所
 | 简称寄宿舍
 |-
-| nowrap="nowrap" | 春の雪
-| nowrap="nowrap" | 春雪
+| nowrap="nowrap" align="center" | 春の雪
+| nowrap="nowrap" align="center" | 春雪
 | 三岛由纪夫的《春雪》是四部曲《丰饶之海》的第一部，讲述大正时代贵族少年松枝清显（まつえ きよあき）与绫仓聪子（あやくら さとこ）的唯美爱情悲剧<br>清显因少年意气不愿承认对聪子的感情，直到聪子被许配给皇室亲王后，才不顾一切与之幽会。聪子怀孕后为避祸出家为尼，清显在雪中求见被拒，最终年仅20岁郁郁而终
 |-
-| nowrap="nowrap" | 若草物語
-| nowrap="nowrap" | 若草物语
+| nowrap="nowrap" align="center" | 若草物語
+| nowrap="nowrap" align="center" | 若草物语
 | “若草物语”是日本对美国作家路易莎·梅·奥尔科特经典小说 《Little Women》 的译名，中文通常译为 《小妇人》。
 |-
-| nowrap="nowrap" | 惜別の日々
-| nowrap="nowrap" | 惜别岁月
+| nowrap="nowrap" align="center" | 惜別の日々
+| nowrap="nowrap" align="center" | 惜别岁月
 | 若菜写的小说，记录桂子和绘美的事情，发布后引起轩然大波
 |-
-| nowrap="nowrap" | 予科生<br>本科生
-| nowrap="nowrap" | 正式科生<br>预备科生
+| nowrap="nowrap" align="center" | 予科生<br>本科生
+| nowrap="nowrap" align="center" | 正式科生<br>预备科生
 | 淡岛学生分这两种
 |-
-| nowrap="nowrap" | 寮<br>ルームメイト
-| nowrap="nowrap" | 宿舍<br>舍友
+| nowrap="nowrap" align="center" | 寮<br>ルームメイト
+| nowrap="nowrap" align="center" | 宿舍<br>舍友
 | 
 |-
-| nowrap="nowrap" | 田畑 若菜<br>（たばた わかな）
-| nowrap="nowrap" | 田畑若菜
+| nowrap="nowrap" align="center" | 田畑 若菜<br>（たばた わかな）
+| nowrap="nowrap" align="center" | 田畑若菜
 | 因为阿姨的话对淡岛产生了兴趣<br>性格亲近人且坦率。<br>毕业后加入淡岛剧团，<br>'''艺名是叶月青（はづきあお）'''<br>退团后开始执笔<br>昵称“若ちゃん”译为“小若”
 |-
-| nowrap="nowrap" | 柏原明穂
-| nowrap="nowrap" | 柏原明穗
+| nowrap="nowrap" align="center" | 柏原明穂
+| nowrap="nowrap" align="center" | 柏原明穗
 | 若菜的后辈、室友。是艺人夫妇柏原隼人、神田美里的女儿。<br>'''艺名是八乙女皐月（八乙女皋月）'''<br>（やむとめさつき）。
 |-
-| nowrap="nowrap" | 大久保あさ美
-| nowrap="nowrap" | 大久保朝美
+| nowrap="nowrap" align="center" | 大久保あさ美
+| nowrap="nowrap" align="center" | 大久保朝美
 | 预科生。讨厌父母信仰宗教，为此很烦恼。
 |-
-| nowrap="nowrap" | 竹原 絹枝<br>（たけはら きぬえ）
-| nowrap="nowrap" | 竹原绢枝
+| nowrap="nowrap" align="center" | 竹原 絹枝<br>（たけはら きぬえ）
+| nowrap="nowrap" align="center" | 竹原绢枝
 | '''田畑若菜的室友，也是宿舍长'''，<br>是'''上田良子的好友'''，<br>两人之前一起演过《罗密欧与朱丽叶》 ，<br>演罗密欧，外号王子<br>'''艺名小鳥遊陽'''（小鸟游阳）
 |-
-| nowrap="nowrap" | 上田 良子<br>（うえだ りょうこ）
-| nowrap="nowrap" | 上田良子
+| nowrap="nowrap" align="center" | 上田 良子<br>（うえだ りょうこ）
+| nowrap="nowrap" align="center" | 上田良子
 | '''竹原娟枝的好友'''，演朱丽叶，外号公主，<br>因为嫉妒娟枝最终没有来到淡岛
 |-
-| nowrap="nowrap" | 村上桃子<br>（むらかみももこ）
-| nowrap="nowrap" | 村上桃子
+| nowrap="nowrap" align="center" | 村上桃子<br>（むらかみももこ）
+| nowrap="nowrap" align="center" | 村上桃子
 | 若菜的好友，同级生，<br>'''昵称“桃ちゃん”译为“小桃”'''
 |-
-| nowrap="nowrap" | 伊吹桂子<br>（いぶきかつらこ）
-| nowrap="nowrap" | 伊吹桂子
+| nowrap="nowrap" align="center" | 伊吹桂子<br>（いぶきかつらこ）
+| nowrap="nowrap" align="center" | 伊吹桂子
 | 她的容貌与父亲相似。曾对身为'''祖母的日柳夏子'''有抵触情绪。<br>在淡岛学生时代，开始很喜欢绘美，但后来与绘美闹矛盾而对其进行欺凌与孤立，最终迫使其退学。这一行为导致她自身也被孤立，并始终怀有罪恶感。毕业后，她作为女演员并未取得大的成就，选择回到淡岛担任教师'''（是若菜的老师）'''。教学风格严厉，被学生们畏惧地称为'''“教官”'''。
 |-
-| nowrap="nowrap" | 山路代志子（よしこ）
-| nowrap="nowrap" | 山路代志子
+| nowrap="nowrap" align="center" | 山路代志子（よしこ）
+| nowrap="nowrap" align="center" | 山路代志子
 | 艺名是日柳夏子（くさなぎ なつこ），<br>桂子的祖母，有名的女演员，<br>丈夫是山路寛一、女儿是山路琉璃子<br>原本说名字打算起美子（よしこ），怕招人嫉妒改为代志子
 |-
-| nowrap="nowrap" | 山路ルリ子
-| nowrap="nowrap" | 山路琉璃子
+| nowrap="nowrap" align="center" | 山路ルリ子
+| nowrap="nowrap" align="center" | 山路琉璃子
 | '''艺名是朝比奈琉璃'''，丈夫是伊吹吉彦<br>我的容貌像我的祖母，也就是父亲的母亲。<br>因为不像父母那样英俊漂亮，所以没有被她母亲所爱。<br>她离开了演艺圈，嫁给了伊吹吉彦
 |-
-| nowrap="nowrap" | 山本雅子
-| nowrap="nowrap" | 山本雅子
-| '''艺名是英雅'''（Hanabusa Miyabi）。<br>琉璃的同学兼挚友。因憧憬日柳夏子而加入淡島劇團，<br>作为女演员大放异彩。
+| nowrap="nowrap" align="center" | 山本雅子
+| nowrap="nowrap" align="center" | 山本雅子
+| '''艺名是英雅'''（Hanabusa Miyabi）。<br>琉璃的同学兼挚友。因憧憬日柳夏子而加入淡岛剧团，<br>作为女演员大放异彩。
 |-
-| nowrap="nowrap" | 田畑佐江子
-| nowrap="nowrap" | 田畑佐江子
+| nowrap="nowrap" align="center" | 田畑佐江子
+| nowrap="nowrap" align="center" | 田畑佐江子
 | 田畑若菜的妈妈
 |-
-| nowrap="nowrap" | 熊田
-| nowrap="nowrap" | 熊田
+| nowrap="nowrap" align="center" | 熊田
+| nowrap="nowrap" align="center" | 熊田
 | 桂子的老师之一
 |-
-| nowrap="nowrap" | 悦子<br>（えつこ）
-| nowrap="nowrap" | 悦子
+| nowrap="nowrap" align="center" | 悦子<br>（えつこ）
+| nowrap="nowrap" align="center" | 悦子
 | 绘美的好友，昵称是小悦，称呼绘美为小绘美，旧姓竹原，结婚后姓浦上，绢枝的阿姨
 |-
-| nowrap="nowrap" | 岡部絵美<br>（おかべえみ）
-| nowrap="nowrap" | 冈部绘美
+| nowrap="nowrap" align="center" | 岡部絵美<br>（おかべえみ）
+| nowrap="nowrap" align="center" | 冈部绘美
 | 特等生，桂子的同级生，遭到桂子霸凌退学，'''夫姓为<br>久保田'''（くぼた）
 |-
-| nowrap="nowrap" | 小野田幸恵
-| nowrap="nowrap" | 小野田幸惠
+| nowrap="nowrap" align="center" | 小野田幸恵
+| nowrap="nowrap" align="center" | 小野田幸惠
 | '''憧憬着绘美'''，认为是自己把绘美逼到退学的，<br>因为爱恋着绘美
 |-
-| nowrap="nowrap" | 保坂さん<br>（ほさか）
-| nowrap="nowrap" | 保坂同学
+| nowrap="nowrap" align="center" | 保坂さん<br>（ほさか）
+| nowrap="nowrap" align="center" | 保坂同学
 | 桂子同学之一，提到一嘴的人
 |-
-| nowrap="nowrap" | 山県沙織<br>
-| nowrap="nowrap" | 山县沙织
+| nowrap="nowrap" align="center" | 山県沙織<br>
+| nowrap="nowrap" align="center" | 山县沙织
 | '''艺名鏑木夕希'''（镝木夕希　かぶらぎ　ゆうき），从淡岛歌剧团退团后，<br>成为四方木田事务所的所属演员
 |-
-| nowrap="nowrap" | 四方木田かよ
-| nowrap="nowrap" | 四方木田佳世
+| nowrap="nowrap" align="center" | 四方木田かよ
+| nowrap="nowrap" align="center" | 四方木田佳世
 | '''艺名悠木みほと（悠木美穗都）'''<br>引退 在叔父开的事务所工作<br>
 |-
-| nowrap="nowrap" | 武内実花子<br>（たけうちみかこ）
-| nowrap="nowrap" | 武内实花子
+| nowrap="nowrap" align="center" | 武内実花子<br>（たけうちみかこ）
+| nowrap="nowrap" align="center" | 武内实花子
 | 小时候体弱多病，在住院生活中憧憬着淡岛歌剧，<br>并入住淡岛歌剧学校。毕业后正式成为淡岛女演员，<br>但很快因病退团，最近刚刚复出。<br>完美主义者
 |-
-| nowrap="nowrap" | 住吉
-| nowrap="nowrap" | 住吉
+| nowrap="nowrap" align="center" | 住吉
+| nowrap="nowrap" align="center" | 住吉
 | 桂子的同级生，现在是伊福部女士，<br>因为自己对桂子欺凌绘美视而不见感到悔恨
 |-
-| nowrap="nowrap" | 藤沢江里<br>（ふじさわ　えり）
-| nowrap="nowrap" | 藤泽江里
+| nowrap="nowrap" align="center" | 藤沢江里<br>（ふじさわ　えり）
+| nowrap="nowrap" align="center" | 藤泽江里
 | 预科生。与梅本美月同寝室。<br>'''憧憬小鸟游阳'''。初中时期有过人际关系方面的烦恼。<br>有同学叫絵莉（えり）澤乃井（さわのい）、希望自己的名字是他们那样的，但和两人有过纠纷，缺乏自信，总希望成为别人， <br>'''艺名蓼科柚叶'''（蓼科柚葉（たてしなゆずは））
 |-
-| nowrap="nowrap" | 小鳥遊沙羅<br>(たかなし さら)
-| nowrap="nowrap" | 小鸟游沙罗
+| nowrap="nowrap" align="center" | 小鳥遊沙羅<br>(たかなし さら)
+| nowrap="nowrap" align="center" | 小鸟游沙罗
 | 预备科学生。和柳原（やなぎはら）同住一间寝室。<br>憧憬小鸟游阳。性格开朗。叔叔和良子结婚，成为了小鸟游良子的侄女。<br>'''艺名沙罗悠斗'''（紗羅悠斗）（さらゆうと）
 |-
-| nowrap="nowrap" | 雅楽川静香<br>（うたがわ　しずか）
-| nowrap="nowrap" | 雅乐川静香
+| nowrap="nowrap" align="center" | 雅楽川静香<br>（うたがわ　しずか）
+| nowrap="nowrap" align="center" | 雅乐川静香
 | 预科生。和小清水（こしみず）（舍长）同住。<br>'''是镝木夕希的粉丝'''。性格文静。 被人认为是帅气，冷静的人，但实际上自己对此有困扰<br>'''艺名香山怜'''（かやまれい）
 |-
-| nowrap="nowrap" | 柳原加代子<br>（やなぎはらかよこ）
-| nowrap="nowrap" | 柳原加代子
+| nowrap="nowrap" align="center" | 柳原加代子<br>（やなぎはらかよこ）
+| nowrap="nowrap" align="center" | 柳原加代子
 | 在淡岛'''是沙罗的舍友'''，现在在做编辑，<br>'''视若菜为恩师'''，因为受她启发选择了做编辑
 |-
-| nowrap="nowrap" | 岡本真麻<br>（あかもとまあさ）
-| nowrap="nowrap" | 冈本真麻
+| nowrap="nowrap" align="center" | 岡本真麻<br>（あかもとまあさ）
+| nowrap="nowrap" align="center" | 冈本真麻
 | 和'''沙罗'''儿时住在一间病房，两人因此相识，<br>身体不好所以经常住院
 |-
-| nowrap="nowrap" | 佐々木香音<br>（ささきかのん）
-| nowrap="nowrap" | 佐佐木香音
+| nowrap="nowrap" align="center" | 佐々木香音<br>（ささきかのん）
+| nowrap="nowrap" align="center" | 佐佐木香音
 | '''静香的好友'''，去了外国留学
 |-
-| nowrap="nowrap" | 小清水理子
-| nowrap="nowrap" | 小清水理子
+| nowrap="nowrap" align="center" | 小清水理子
+| nowrap="nowrap" align="center" | 小清水理子
 | 小清水的'''妹妹'''
 |-
-| nowrap="nowrap" | 梅本美月<br>（うめもとみづき）
-| nowrap="nowrap" | 梅本美月
+| nowrap="nowrap" align="center" | 梅本美月<br>（うめもとみづき）
+| nowrap="nowrap" align="center" | 梅本美月
 | '''藤泽江里的室友'''，是个温柔的前辈
 |-
-| nowrap="nowrap" | 司玲於奈<br>(つかされおな)
-| nowrap="nowrap" | 司玲于奈
+| nowrap="nowrap" align="center" | 司玲於奈<br>(つかされおな)
+| nowrap="nowrap" align="center" | 司玲于奈
 | 演员
 |-
-| nowrap="nowrap" | 浅香みどり
-| nowrap="nowrap" | 浅香绿
+| nowrap="nowrap" align="center" | 浅香みどり
+| nowrap="nowrap" align="center" | 浅香绿
 | '''浅上レオ（浅上玲央）是艺名'''，<br>含有憧憬れおな的意思
 |-
-| nowrap="nowrap" | 荒木玲奈<br>（あらきれな）
-| nowrap="nowrap" | 荒木玲奈
+| nowrap="nowrap" align="center" | 荒木玲奈<br>（あらきれな）
+| nowrap="nowrap" align="center" | 荒木玲奈
 | 艺人
 |-
-| nowrap="nowrap" | 有川瞬<br>（ありかわしゅん）
-| nowrap="nowrap" | 有川瞬
+| nowrap="nowrap" align="center" | 有川瞬<br>（ありかわしゅん）
+| nowrap="nowrap" align="center" | 有川瞬
 | 因为是有名人的亲戚受到同学的质疑，嫉妒和嘲笑
 |-
-| nowrap="nowrap" | 小日向要
-| nowrap="nowrap" | 小日向要
+| nowrap="nowrap" align="center" | 小日向要
+| nowrap="nowrap" align="center" | 小日向要
 | きゃなめ是爱称
 |-
-| nowrap="nowrap" | 蓼科<br>（たでしな）
-| nowrap="nowrap" | 蓼科
+| nowrap="nowrap" align="center" | 蓼科<br>（たでしな）
+| nowrap="nowrap" align="center" | 蓼科
 | 春雪中聪子的贴身女侍
 |-
-| nowrap="nowrap" | 夏木詩子<br>（なつきうたこ）
-| nowrap="nowrap" | 夏目诗子
+| nowrap="nowrap" align="center" | 夏木詩子<br>（なつきうたこ）
+| nowrap="nowrap" align="center" | 夏目诗子
 | 有名的艺人，淡岛歌剧团的TOP
 |-
-| nowrap="nowrap" | 長谷川慎爾<br>（はせがわしんじ）
-| nowrap="nowrap" | 长谷川慎二
+| nowrap="nowrap" align="center" | 長谷川慎爾<br>（はせがわしんじ）
+| nowrap="nowrap" align="center" | 長谷川慎二
 | '''母亲是夏目诗子'''，但是没有演戏的才能，但一直在写作<br>一直在追逐母亲的幻影而活
 |-
-| nowrap="nowrap" | 城芙美子<br>（しろふむこ）
-| nowrap="nowrap" | 城芙美子
+| nowrap="nowrap" align="center" | 城芙美子<br>（しろふむこ）
+| nowrap="nowrap" align="center" | 城芙美子
 | 开设了城芙美子培训班
 |-
-| nowrap="nowrap" | 森久保沙織<br>（もりくぼさおり）
-| nowrap="nowrap" | 森久保纱织
+| nowrap="nowrap" align="center" | 森久保沙織<br>（もりくぼさおり）
+| nowrap="nowrap" align="center" | 森久保纱织
 | 昵称是さーちゃん（小沙）
 |-
-| nowrap="nowrap" | 瀧本由加里<br>（たきもとゆかり）
-| nowrap="nowrap" | 滝本由加里
+| nowrap="nowrap" align="center" | 瀧本由加里<br>（たきもとゆかり）
+| nowrap="nowrap" align="center" | 滝本由加里
 | 昵称是ゆかりちゃん（小由加里），'''母亲是城芙美子'''<br>和朋友森久保纱织在培训班认识，一起报考淡岛歌剧学园，但落榜了
 |-
-| nowrap="nowrap" | 秋彦<br>（あきひこ）
-| nowrap="nowrap" | 秋彦
+| nowrap="nowrap" align="center" | 秋彦<br>（あきひこ）
+| nowrap="nowrap" align="center" | 秋彦
 | 绘美的妹妹的丈夫
 |-
-| nowrap="nowrap" | 宮島<br>（みやじま）
-| nowrap="nowrap" | 宫岛
+| nowrap="nowrap" align="center" | 宮島<br>（みやじま）
+| nowrap="nowrap" align="center" | 宫岛
 | 淡岛歌剧团相关人员
 |-
-| nowrap="nowrap" | 柏木拓人
-| nowrap="nowrap" | 柏木拓人
+| nowrap="nowrap" align="center" | 柏木拓人
+| nowrap="nowrap" align="center" | 柏木拓人
 | 和若菜年纪相仿的男生，喜欢淡岛剧，经常和奶奶一起看<br>但是没有朋友一起看，于是找同好さやか一起
 |-
-| nowrap="nowrap" | 吉村清日
-| nowrap="nowrap" | 吉村清日
+| nowrap="nowrap" align="center" | 吉村清日
+| nowrap="nowrap" align="center" | 吉村清日
 | さやか作网名，是个喜欢淡岛剧的大叔
 |}
 
