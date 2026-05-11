@@ -1,10 +1,10 @@
-{| class="wikitable" style="width: 100%;"
+{| class="wikitable"
 |-
-! style="white-space: nowrap;" | 角色及其他
-! style="white-space: nowrap;" | 中文译名
+! nowrap="nowrap" | 角色及其他
+! nowrap="nowrap" | 中文译名
 ! 简介
 |-
-| style="white-space: nowrap;" | 鹿鳴館<br>（ろくめいかん）
+| nowrap="nowrap" | 鹿鳴館<br>（ろくめいかん）
 | 鹿鸣馆
 | 无
 |-
