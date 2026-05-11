@@ -1,7 +1,6 @@
 > **声明**：本指南旨在为 TSDM 字幕组组内成员提供统一的 Git 协作标准与操作指引，确保项目在版本管理、溯源及交付流程中保持高效一致。
 
-[Github使用介绍（官方）](https://docs.github.com/zh/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/about-commits)
-
+[Github使用介绍（官方）](https://docs.github.com/zh/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/about-commits)|
 [Github网页中文化插件](https://github.com/maboloshi/github-chinese)
 ---
 
