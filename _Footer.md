@@ -1,0 +1,1 @@
+加入我们：QQ群聊[TSDM字幕组筹备组](https://qm.qq.com/q/RsRVW4b7a)
