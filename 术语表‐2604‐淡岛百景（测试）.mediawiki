@@ -1,3 +1,7 @@
+== 目录 ==
+__TOC__
+
+== 角色相关 ==
 {| class="wikitable"
 ! nowrap="nowrap" align="center" | 角色及其他
 ! nowrap="nowrap" align="center" | 中文译名
@@ -203,5 +207,11 @@
 | nowrap="nowrap" align="center" | 吉村清日
 | さやか作网名，是个喜欢淡岛剧的大叔
 |}
+
+== 其他 ==
+
+== 测试用 ==
+
+== 测试用 ==
 
 : <span id="intro1"></span> 你可以在淡岛群文件找到原文及前十九话译文
