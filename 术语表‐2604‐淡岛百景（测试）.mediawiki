@@ -217,7 +217,7 @@ __TOC__
 ! nowrap="nowrap" align="center" | 修改建议
 |-
 | nowrap="nowrap" align="center" | 1
-| nowrap="nowrap" align="center" | Dialogue: 1,0:10:36.02,0:10:40.34,淡岛_对白 中文,Wakana,0,0,0,,通过陷害别人获得的第一名 真得有意义吗
+| nowrap="nowrap" align="center" | Dialogue: 1,0:10:36.02,0:10:40.34,淡岛_对白 中文,Wakana,0,0,0,,<br>通过陷害别人获得的第一名 真得有意义吗
 | 真得有意义吗 → 真的有意义吗
 |}
 == 测试用 ==
