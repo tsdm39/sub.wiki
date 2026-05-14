@@ -211,14 +211,15 @@ __TOC__
 == 其他 ==
 
 == 合集修正备注 ==
- {| class="wikitable"
-! 字段 !! 内容
+{| class="wikitable"
+| nowrap="nowrap" align="center" | 集数+时间
+| nowrap="nowrap" align="center" | 第一集0:10:36.02
 |-
-| 集数+时间 || 第一集0:10:36.02
+| nowrap="nowrap" align="center" | 原文
+| nowrap="nowrap" align="center" | 通过陷害别人获得的第一名 真得有意义吗
 |-
-| 原文 || 通过陷害别人获得的第一名 真得有意义吗
-|-
-| 修改备注 || 通过陷害别人获得的第一名 真的有意义吗
+| nowrap="nowrap" align="center" | 修改备注
+| nowrap="nowrap" align="center" | 通过陷害别人获得的第一名 真的有意义吗
 |}
 
  
