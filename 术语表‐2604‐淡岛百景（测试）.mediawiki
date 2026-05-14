@@ -212,8 +212,8 @@ __TOC__
 
 == 合集修正备注 ==
 {| class="wikitable"
-| nowrap="nowrap" align="center" | 集数+时间
-| nowrap="nowrap" align="center" | 第一集0:10:36.02
+| nowrap="nowrap" align="center" | 集数/时间
+| nowrap="nowrap" align="center" | 第一集/0:10:36.02
 |-
 | nowrap="nowrap" align="center" | 原文
 | nowrap="nowrap" align="center" | 通过陷害别人获得的第一名 真得有意义吗
@@ -222,8 +222,27 @@ __TOC__
 | nowrap="nowrap" align="center" | 通过陷害别人获得的第一名 真的有意义吗
 |}
 
- 
- 
+{| class="wikitable"
+| nowrap="nowrap" align="center" | 集数/时间
+| nowrap="nowrap" align="center" | 第一集/0:00:53.97
+|-
+| nowrap="nowrap" align="center" | 原文
+| nowrap="nowrap" align="center" | {\pos(1443.6,716.8)\\fscx100\fscy100\frz34.18}入住申请\N预备科A 田畑若菜
+|-
+| nowrap="nowrap" align="center" | 修改备注
+| nowrap="nowrap" align="center" | 需要进行后期完善
+|}
+
+{| class="wikitable"
+| nowrap="nowrap" align="center" | 集数/时间
+| nowrap="nowrap" align="center" | 第一集
+|-
+| nowrap="nowrap" align="center" | 原文
+| nowrap="nowrap" align="center" |所有人名过场样式
+|-
+| nowrap="nowrap" align="center" | 修改备注
+| nowrap="nowrap" align="center" | 需要与后续集数的样式统一
+|}
 == 测试用 ==
 
 : <span id="intro1"></span> 你可以在淡岛群文件找到原文及前十九话译文
