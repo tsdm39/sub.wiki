@@ -211,17 +211,12 @@ __TOC__
 == 其他 ==
 
 == 合集修正备注 ==
-{| class="wikitable"
-! nowrap="nowrap" align="center" | 集数
-! nowrap="nowrap" align="center" | 原文
-! nowrap="nowrap" align="center" | 修改建议
-|-
-| nowrap="nowrap" align="center" | 1
-| nowrap="nowrap" align="center" | Dialogue: 1,0:10:36.02,0:10:40.34,淡岛_对白 中文,Wakana,0,0,0,,<br>通过陷害别人获得的第一名 真得有意义吗
-| 真得有意义吗 → 真的有意义吗
-|-
+|集数+时间 |原文 |修改备注|
+|:---:|:---:|:---:|
+|第一集0:10:36.02|通过陷害别人获得的第一名 真得有意义吗|通过陷害别人获得的第一名 真的有意义吗|
 
-|}
+ 
+ 
 == 测试用 ==
 
 : <span id="intro1"></span> 你可以在淡岛群文件找到原文及前十九话译文
