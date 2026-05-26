@@ -243,6 +243,17 @@ __TOC__
 | nowrap="nowrap" align="center" | 修改备注
 | nowrap="nowrap" align="center" | 需要与后续集数的样式统一
 |}
+
+{| class="wikitable"
+| nowrap="nowrap" align="center" | 集数/时间
+| nowrap="nowrap" align="center" | 第四集
+|-
+| nowrap="nowrap" align="center" | 原文
+| nowrap="nowrap" align="center" |后期进行了更新
+|-
+| nowrap="nowrap" align="center" | 修改备注
+| nowrap="nowrap" align="center" | 可以直接重新压制后发布
+|}
 == 测试用 ==
 
 : <span id="intro1"></span> 你可以在淡岛群文件找到原文及前十九话译文
