@@ -11,6 +11,10 @@ __TOC__
 | nowrap="nowrap" align="center" | 鹿鸣馆
 | 无
 |-
+| nowrap="nowrap" align="center" | 先輩
+| nowrap="nowrap" align="center" | 学姐/学长
+| 无
+|-
 | nowrap="nowrap" align="center" | 淡島合宿所
 | nowrap="nowrap" align="center" | 淡岛合宿所
 | 简称寄宿舍
