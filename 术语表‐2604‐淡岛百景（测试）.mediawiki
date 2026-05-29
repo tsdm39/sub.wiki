@@ -125,7 +125,7 @@ __TOC__
 |-
 | nowrap="nowrap" align="center" | 小鳥遊紗羅<br>(たかなし さら)
 | nowrap="nowrap" align="center" | 小鸟游纱罗
-| 预备科学生。和柳原（やなぎはら）同住一间寝室。<br>憧憬小鸟游阳。性格开朗。叔叔和良子结婚，成为了小鸟游良子的侄女。<br>'''艺名沙罗悠斗'''（紗羅悠斗）（さらゆうと）
+| 预备科学生。和柳原（やなぎはら）同住一间寝室。<br>憧憬小鸟游阳。性格开朗。叔叔和良子结婚，成为了小鸟游良子的侄女。<br>'''艺名纱罗悠斗'''（紗羅悠斗）（さらゆうと）
 |-
 | nowrap="nowrap" align="center" | 雅楽川静香<br>（うたがわ　しずか）
 | nowrap="nowrap" align="center" | 雅乐川静香
@@ -133,11 +133,11 @@ __TOC__
 |-
 | nowrap="nowrap" align="center" | 柳原加代子<br>（やなぎはらかよこ）
 | nowrap="nowrap" align="center" | 柳原加代子
-| 在淡岛'''是沙罗的舍友'''，现在在做编辑，<br>'''视若菜为恩师'''，因为受她启发选择了做编辑
+| 在淡岛'''是纱罗的舍友'''，现在在做编辑，<br>'''视若菜为恩师'''，因为受她启发选择了做编辑
 |-
 | nowrap="nowrap" align="center" | 岡本真麻<br>（あかもとまあさ）
 | nowrap="nowrap" align="center" | 冈本真麻
-| 和'''沙罗'''儿时住在一间病房，两人因此相识，<br>身体不好所以经常住院
+| 和'''纱罗'''儿时住在一间病房，两人因此相识，<br>身体不好所以经常住院
 |-
 | nowrap="nowrap" align="center" | 佐々木香音<br>（ささきかのん）
 | nowrap="nowrap" align="center" | 佐佐木香音
