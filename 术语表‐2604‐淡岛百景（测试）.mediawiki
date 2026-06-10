@@ -39,6 +39,10 @@ __TOC__
 | nowrap="nowrap" align="center" | 宿舍<br>舍友
 | 
 |-
+| nowrap="nowrap" align="center" | 洗面
+| nowrap="nowrap" align="center" | 洗漱间
+| 
+|-
 | nowrap="nowrap" align="center" | 田畑 若菜<br>（たばた わかな）
 | nowrap="nowrap" align="center" | 田畑若菜
 | 因为阿姨的话对淡岛产生了兴趣<br>性格亲近人且坦率。<br>毕业后加入淡岛剧团，<br>'''艺名是叶月青（はづきあお）'''<br>退团后开始执笔<br>昵称“若ちゃん”译为“小若”
@@ -257,6 +261,17 @@ __TOC__
 |-
 | nowrap="nowrap" align="center" | 修改备注
 | nowrap="nowrap" align="center" | 可以直接重新压制后发布
+|}
+
+{| class="wikitable"
+| nowrap="nowrap" align="center" | 集数/时间
+| nowrap="nowrap" align="center" | 第二集
+|-
+| nowrap="nowrap" align="center" | 原文
+| nowrap="nowrap" align="center" |省略号部分为三个点
+|-
+| nowrap="nowrap" align="center" | 修改备注
+| nowrap="nowrap" align="center" | 统一为省略号
 |}
 == 测试用 ==
 
